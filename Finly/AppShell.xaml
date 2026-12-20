@@ -1,0 +1,8 @@
+<Shell xmlns="http://schemas.microsoft.com/dotnet/2021/maui" xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml" xmlns:local="clr-namespace:Finly" x:Class="Finly.AppShell" Shell.NavBarIsVisible="False" Shell.TabBarBackgroundColor="#172D27" Shell.TabBarTitleColor="#CEFA91" Shell.TabBarUnselectedColor="White">
+ <TabBar>
+  <ShellContent Title="Обзор" ContentTemplate="{DataTemplate local:MainPage}"/>
+  <ShellContent Title="История" ContentTemplate="{DataTemplate local:HistoryPage}"/>
+  <ShellContent Title="Аналитика" ContentTemplate="{DataTemplate local:AnalyticsPage}"/>
+  <ShellContent Title="Бюджет" ContentTemplate="{DataTemplate local:BudgetPage}"/>
+ </TabBar>
+</Shell>

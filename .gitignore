@@ -1,0 +1,8 @@
+bin/
+obj/
+.idea/
+.DS_Store
+
+# Локальный генератор для старой версии макета
+/Prototype/code.js
+/Prototype/manifest.json
